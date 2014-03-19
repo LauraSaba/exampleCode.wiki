@@ -1,0 +1,1 @@
+[batch adjustment.wCombat.R](../blob/master/batch adjustment.wCombat.R) is an example program that using the [ComBat algorithm](http://www.bu.edu/jlab/wp-assets/ComBat/Abstract.html). 
