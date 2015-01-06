@@ -6,5 +6,5 @@ More Info On:
 [[Batch Adjustment With ComBat]]
 
 Links to other Wiki Pages:  
-[[RNA-Seq References]]
+[[RNA-Seq References]]  
 [[Reproducible Research]]
