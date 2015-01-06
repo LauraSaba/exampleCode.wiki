@@ -8,3 +8,10 @@ More Info On:
 Links to other Wiki Pages:  
 [[RNA-Seq References]]  
 [[Reproducible Research]]
+
+Statistics/Genomics Blogs:
+[Simply Statistics](http://simplystatistics.org/)  
+[Karl Broman](http://kbroman.wordpress.com/)  
+[Andrew Gelman](http://andrewgelman.com/)  
+[Stats Chat](http://www.statschat.org.nz/)  
+[Bits of DNA](http://liorpachter.wordpress.com/)  
