@@ -6,8 +6,9 @@ More Info On:
 [[Batch Adjustment With ComBat]]
 
 Links to other Wiki Pages:  
-[[RNA-Seq References]]  
 [[Reproducible Research]]
+[[RNA-Seq References]]  
+[[WGCNA]]
 
 Statistics/Genomics Blogs:  
 [Simply Statistics](http://simplystatistics.org/)  
